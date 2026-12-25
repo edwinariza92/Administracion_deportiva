@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# OpenCode local deps
+.opencode/node_modules/
+
+# Excluido por tamaño (decision usuario 2026-12-25)
+Fundamentos antropologicos del deporte/XIV-Congreso-Antropologia-PRE-PRINT.pdf

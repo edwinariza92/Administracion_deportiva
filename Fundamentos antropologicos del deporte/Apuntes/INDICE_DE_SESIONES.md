@@ -1,0 +1,8 @@
+# Índice de sesiones — Fundamentos antropológicos del deporte
+
+| Fecha | Tema | Archivo del apunte | Estado del tema | Dudas / próximo paso |
+|---|---|---|---|---|
+| 2026-11-26 | Antropología y cultura (Módulo 1, sesión 1) | `2026-11-26_antropologia-y-cultura.md` | Comprendido | Mantener la redacción exacta del plan sobre códigos culturales. Sin texto completo de las obras en bases de datos. |
+| 2026-12-12 | La antropología del deporte (Módulo 1, sesión 2) | `2026-12-12_la-antropologia-del-deporte.md` | Comprendido | Definición afianzada con explicación y caso propio (2026-12-14). Pendiente opcional: reforzar con fuente Besnier/Brownell/Carter. Próximo: Cultura y deporte. |
+| 2026-12-18 | Cultura y deporte (Módulo 1, sesión 3) | `2026-12-18_cultura-y-deporte.md` | Comprendido | Comprensión demostrada en mini comprobación (2026-12-18): identifica normas/símbolos/rituales y pertenencia/exclusión; ajustar detalle: premiar solo al campeón refuerza valor de resultado/ganar. Falta afinar con fuentes del plan (Velasco, Pérez Galán y Porada, Vásquez Gil). Próximo: Raza y deporte (S4). |
+| 2026-12-19 | Raza y deporte desde una perspectiva cultural (Módulo 1, sesión 4) | `2026-12-19_raza-y-deporte-desde-una-perspectiva-cultural.md` | Comprendido | Comprensión demostrada (2026-12-19): explicó con palabras propias y aplicó en ejemplo nuevo (baloncesto) estereotipo, naturalización y discriminación, con medida preventiva. Pendiente opcional: trabajar `The Myth of Racial Superiority in Sports.pdf` (local, en inglés) para microexamen 4 y afinar con fuentes del plan (ECRI, SOS Racismo 2024, Valle Idárraga, Muñoz Rojo). |
