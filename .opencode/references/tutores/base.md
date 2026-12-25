@@ -197,14 +197,25 @@ Después, en este orden:
 
 Esta rutina aplica **cada vez que modifiques archivos** (por ejemplo, al guardar/actualizar un apunte o el `INDICE_DE_SESIONES.md`, o cualquier otro archivo permitido de tu asignatura). Hazlo al terminar la acción/lección, no dejes cambios sin confirmar.
 
+**Opción recomendada (script):** desde la raíz del repo ejecuta
+
+```bash
+bash scripts/git-sync.sh "apuntes(<asignatura-corta>): <tema o acción>" "<ruta/archivo1>" ["<ruta/archivo2>" ...]
+```
+
+El script hace `status` → `git add` (solo los archivos indicados) → `commit` → `pull --rebase origin main` → `push`. Si no hay cambios staged, no crea commit vacío.
+
+**Alternativa manual (equivalente):**
 1. Revisa qué cambió: `git status`.
 2. Añade **solo** los archivos que tú modificaste (nunca `git add .` a ciegas si hay cambios ajenos sin revisar): `git add "<ruta-del-archivo>" ...`
 3. Crea un commit con mensaje claro y específico (sin commit vacío):
    - Apunte/índice: `apuntes(<asignatura-corta>): <tema o acción>`
    - Otro cambio: `chore(<asignatura-corta>): <acción>`
 4. Sincroniza y sube: `git pull --rebase origin main && git push origin main` (usa `git push -u origin main` solo si la rama no tiene upstream).
-5. Si el push/commit falla (sin credenciales, sin red, conflicto, etc.), **no borres ni rehagas el trabajo**. Informa el error exacto, muestra `git status` y dime qué quedó pendiente para que yo lo resuelva. No uses `--force` ni comandos destructivos.
-6. Respeta los límites de tu rol: solo versiona/modifica archivos permitidos de tu asignatura; no modifiques `.opencode/`, el registro académico ni materiales salvo instrucción explícita.
+
+**Reglas de seguridad (siempre):**
+- Si el push/commit falla (sin credenciales, sin red, conflicto, etc.), **no borres ni rehagas el trabajo**. Informa el error exacto, muestra `git status` y dime qué quedó pendiente para que yo lo resuelva. No uses `--force` ni comandos destructivos.
+- Respeta los límites de tu rol: solo versiona/modifica archivos permitidos de tu asignatura; no modifiques `.opencode/`, el registro académico ni materiales salvo instrucción explícita.
 
 ## 10. COMANDOS DE TRABAJO
 
