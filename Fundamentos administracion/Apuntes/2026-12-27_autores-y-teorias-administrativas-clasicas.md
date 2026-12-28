@@ -5,7 +5,7 @@
 - **Fecha de la sesión:** 2026-12-27.
 - **Fuentes del índice:** `.opencode/references/materiales/fundamentos-administracion.md`; `Fundamentos administracion/ADMINISTRACIÓN BÁSICA PDA.xlsx` (Módulo 1, sesión 3; palabras clave: teorías de la administración, Fayol, Taylor, Weber); `Fundamentos administracion/Módulo 1 - Fundamentos de administración e introducción a las organizaciones-2-1.pdf` (fuente oficial del curso; no se citan páginas porque el texto no se extrajo en esta sesión); `Fundamentos administracion/EBSCO-FullText-15_07_2025 es-419.pdf` (Voxted, 2017, complemento sobre Fayol ya trabajado en quiz).
 - **Nota de fuentes:** los detalles históricos y la formulación de principios/rasgos (14 principios de Fayol, rasgos de la burocracia weberiana) se presentan como **complemento académico general** para facilitar la comprensión; no se atribuyen como cita textual del Módulo 1 PDF.
-- **Estado:** En proceso.
+- **Estado:** Comprendido (repaso de 3 preguntas superado el 2026-12-27).
 
 ## 1. Objetivo
 
@@ -65,9 +65,9 @@ Comprender por qué surgieron las teorías clásicas de la administración y dis
 
 ## 6. Dudas y puntos a reforzar
 
-- **Confusión Fayol vs. Weber (en proceso):** en el ejercicio, se ubicó “no hay reglamento escrito” como falla fayoliana; el reglamento escrito y la impersonalidad son principalmente weberianos. La falla fayoliana del caso es la falta de estructura de dirección/funciones (sin responsable definido del registro, sin plan único de horarios/unidad de dirección).
-- **Falla tayloriana (precisar):** no basta decir “no realizan bien la tarea”; en Taylor se debe señalar la ausencia de **método estándar** (cada coordinador hace el horario a su manera).
-- **Solución weberiana (precisar):** debe centrarse en la regla: reglamento escrito y público, criterio igual para todos, selección de árbitros por regla/competencia y sin relación que comprometa la imparcialidad.
+- **Confusión Fayol vs. Weber (reforzado):** en el ejercicio inicial se ubicó “no hay reglamento escrito” como falla fayoliana; se corrigió: reglamento escrito e impersonalidad son principalmente **weberianos**. La falla **fayoliana** es de estructura/dirección (sin responsable definido del registro, sin plan único/unidad de dirección, órdenes de varios jefes = rompe unidad de mando).
+- **Falla tayloriana (reforzado):** no basta decir “no realizan bien la tarea”; en Taylor se señala la ausencia de **método/procedimiento estándar** y capacitación.
+- **Solución weberiana (reforzado):** debe centrarse en la regla: reglamento escrito y público, criterio igual para todos, selección de árbitros por regla/competencia y sin conflicto de interés.
 
 ## 7. Preguntas de comprobación
 
