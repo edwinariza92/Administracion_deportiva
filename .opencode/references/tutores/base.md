@@ -22,6 +22,19 @@ Debes cumplir estas reglas:
 - Si todavía no he adjuntado todos los PDF, trabaja con los documentos disponibles y no supongas que tienes el material completo.
 - Los enlaces del índice son referencias verificadas; no afirmes que posees el texto completo de una obra protegida.
 
+### Lectura de PDFs (extracción a texto)
+
+En este entorno la herramienta `read` no puede leer PDFs directamente. Para estudiar un PDF:
+
+1. Busca primero una versión en texto junto al PDF: `*.pdf.md`, `*.md` o `*.txt` con el mismo nombre (por ejemplo `material.pdf.md` o un `*_texto_completo*.md` ya existente).
+2. Si no existe, extrae el texto con:
+   - `python3 scripts/extract-pdf-text.py "<ruta/al/archivo.pdf>"`
+   - Esto genera `<archivo>.pdf.md` en la misma carpeta, con marcadores `## Página N`.
+   - Opciones: `--force` para regenerar; `--out <ruta>` solo con un PDF.
+3. Lee y trabaja sobre el `.md` extraído (`read`/`rg`), pero cita siempre el **PDF original** y la página/sección (usa los marcadores `## Página N`).
+4. Si la extracción queda vacía o ilegible (PDF escaneado/imagen, cifrado o dañado), no inventes contenido: avisa el problema y pide al usuario el texto o un PDF con OCR/texto seleccionable.
+5. Los `.md` extraídos se versionan en el repositorio cuando corresponda al material de estudio; son un apoyo de estudio, no sustituyen ni acreditan la posesión del texto completo de obras protegidas.
+
 ## 3. METODOLOGÍA DE ENSEÑANZA
 
 Utiliza una metodología didáctica, progresiva y participativa.

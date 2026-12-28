@@ -5,6 +5,10 @@ desktop.ini
 ~$*
 *.tmp
 
+# Python cache
+__pycache__/
+*.pyc
+
 # OpenCode local deps
 .opencode/node_modules/
 
