@@ -5,7 +5,7 @@
 - **Fecha de la sesión:** 2026-12-28.
 - **Fuentes del índice:** `.opencode/references/materiales/fundamentos-administracion.md`; `Fundamentos administracion/ADMINISTRACIÓN BÁSICA PDA.xlsx` (Módulo 1); `Fundamentos administracion/Módulo 1 - Fundamentos de administración e introducción a las organizaciones-2-1.pdf` (sección 1.2.2 y 1.3, pp. 13–16; sección 2.2.1, pp. 17–18; sección 3, pp. 43–52). Cita sobre páginas del **PDF original** (marcadores `## Página N` del apoyo extraído `...pdf.md`, generado en esta sesión con `scripts/extract-pdf-text.py`; no se versiona ese apoyo).
 - **Nota de fuentes:** en el PDF no existe un capítulo único titulado «Competencias, retos y ética»; el eje del PDA se articula con los apartados citados. Las citas de Chiavenato (2007), Torres (2014), Hope (2016) y Gómez (2014) aparecen dentro del Módulo 1 como fuentes del propio material. No se afirma posesión del texto completo de obras protegidas fuera de este PDF local.
-- **Estado:** En proceso (lección explicada; comprobación pendiente de respuesta del estudiante).
+- **Estado:** Comprendido (comprobación superada el 2026-12-28: el estudiante justificó una decisión con competencia sistémica, justicia y estructura, y diferenció justicia de impersonalidad).
 
 ## 1. Objetivo
 
@@ -76,9 +76,9 @@ Comprender qué competencias y habilidades distinguen al administrador del ejecu
 
 ## 6. Dudas y puntos a reforzar
 
-- **Comprobación sin responder:** las 3 preguntas de la sección 7 quedan pendientes para la próxima sesión; por eso el estado es **En proceso**.
-- **Punto a vigilar:** diferenciar con precisión *justicia* (virtud cardinal, p. 15) de *impersonalidad* (rasgo burocrático weberiano, S3); ambas se parecen en la aplicación («misma regla para todos») pero tienen fundamento distinto.
-- **Punto a vigilar:** no reducir «competencia» a «habilidad» ni reducir la ética a «cumplir el reglamento».
+- **Comprobación superada (2026-12-28):** el estudiante identificó que las habilidades no bastan sin competencias y definió la competencia sistémica; aplicó el caso priorizando el torneo ya reservado (recursos, logística), justificó con justicia (derecho de quien ya reservó) y con la variable de estructura (procedimiento de reserva/responsable/rol de autorización); diferenció justicia (virtud) de impersonalidad (normas/criterios objetivos).
+- **Punto a vigilar (refuerzo ligero):** al explicar impersonalidad, evitar definirla como “no tener emociones”; es decidir por norma/cargo/criterio objetivo, no por favoritismo.
+- **Punto a vigilar:** seguir conectando sistémica con “equilibrio de funciones” (finanzas, RH, comercial, operación), no solo con una sola actividad.
 
 ## 7. Preguntas de comprobación
 
@@ -86,6 +86,8 @@ Comprender qué competencias y habilidades distinguen al administrador del ejecu
 2. En el caso de Club Service S.A.S., el socio influyente pide usar la cancha sin reserva y hay un torneo programado: identifica una competencia, una virtud y una de las seis variables de la TGA involucradas, y justifica tu decisión.
 3. ¿En qué se diferencian «justicia» (virtud, p. 15) e «impersonalidad» (Weber, S3) en este mismo caso?
 
-**Respuestas**
+**Respuestas (demostración del estudiante, 2026-12-28)**
 
-*(Pendientes: el estudiante aún no las ha respondido en la sesión 2026-12-28. No se registran anticipadamente para no sustituir su comprobación.)*
+1. No bastan las habilidades porque también se necesitan competencias para cumplir el objetivo. La competencia sistémica es encajar las actividades de la organización, buscando el equilibrio de todas las funciones empresariales (p. 13).
+2. Decisión: dar prioridad al torneo ya programado, comunicar al socio sin entrar en discusión y explicarle la situación. Competencia sistémica: el torneo mueve recursos, reservas y logística (integrar operación/recursos). Justicia (virtud): respetar el derecho de quien ya tenía la reserva/programación. Variable de estructura (TGA): procedimiento de reserva y del torneo, responsable y rol de quien autoriza.
+3. Justicia = virtud que lleva a respetar lo que corresponde a cada quien. Impersonalidad = decidir por normas, cargos y criterios objetivos (no por favoritismo).
